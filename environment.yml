@@ -1,0 +1,16 @@
+name: markdown-converter
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+      - mistune
+      - fpdf
+      - python-docx
+      - pillow
+      - tqdm
+      - watchdog
+      - requests
+      - ebooklib

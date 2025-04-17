@@ -1,0 +1,24 @@
+{
+  "name": "web-preview",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prebuild": "copy ..\\content.md .\\public\\content.md",
+    "build": "vite build",
+    "preview-web": "vite preview",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.1",
+    "@emotion/styled": "^11.11.0",
+    "@mui/material": "^5.15.0",
+    "framer-motion": "^11.0.17",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-markdown": "^8.0.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.0",
+    "vite": "^5.2.0"
+  }
+}
